@@ -1,7 +1,9 @@
-POST http://localhost:3001/api/notes
+POST http://localhost:3003/api/blogs
 content-type: application/json
 
  {
- "content": "sample",
- "important": "true"
+ "title": "moo'ock academie",
+ "author": "true",
+  "url": "true",
+   "likes": 12
  }

@@ -1,0 +1,6 @@
+PUT http://localhost:3003/api/blogs/68b95f26dda5d27ea70f1f61
+content-type: application/json
+
+ {
+   "likes": 50
+ }

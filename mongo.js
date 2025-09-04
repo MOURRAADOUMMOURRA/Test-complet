@@ -7,7 +7,7 @@ if (process.argv.length < 3) {
 
 const password = process.argv[2]
 
-const url = `mongodb+srv://NgCarl:${password}@cluster0.wdrgozc.mongodb.net/Notes?retryWrites=true&w=majority&appName=Cluster0`
+const url = `mongodb+srv://jordansongfack:${password}@notes.wdrgozc.mongodb.net/Jordan?retryWrites=true&w=majority&appName=notes`
 
 mongoose.set('strictQuery', false)
 
@@ -20,10 +20,10 @@ const noteSchema = new mongoose.Schema({
 
 const Note = mongoose.model('Note', noteSchema)
 
-const note = new Note({
-  content: 'HTML is easy',
-  important: true,
-})
+// const note = new Note({
+//   content: 'HTML is easy',
+//   important: true,
+// })
 
 // note.save().then((result) => {
 //   console.log('note saved!')
